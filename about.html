@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | TechNova Peshawar</title>
+  <meta name="description" content="Learn about TechNova, a technology-focused shopping destination serving customers in Peshawar, Khyber Pakhtunkhwa, Pakistan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-page="about">
+  <div id="pageLoader" class="page-loader" aria-hidden="true">
+    <div class="page-loader__logo">
+      <span class="page-loader__logo-mark"><i class="fa-solid fa-bolt"></i></span>
+      <span>Tech<em>Nova</em></span>
+    </div>
+    <div class="page-loader__spinner"></div>
+    <div class="page-loader__bar"><div class="page-loader__bar-fill"></div></div>
+  </div>
+
+  <div class="announcement-bar">
+    <div class="container announcement-bar__inner">
+      <span class="announcement-bar__dot"></span>
+      <span>Your Favourite Tech Store in Peshawar | Discover Amazing Deals</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo"><span class="brand-logo__icon"><i class="fa-solid fa-bolt"></i></span><span>Tech<em>Nova</em></span></a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link" data-nav="home">Home</a>
+        <a href="shop.html" class="nav-link" data-nav="shop">Shop</a>
+        <a href="categories.html" class="nav-link" data-nav="categories">Categories</a>
+        <a href="shop.html?deals=true" class="nav-link" data-nav="deals">Deals</a>
+        <a href="about.html" class="nav-link is-active" data-nav="about">About</a>
+        <a href="contact.html" class="nav-link" data-nav="contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <form class="nav-search" id="headerSearchForm" role="search">
+          <input type="search" id="headerSearchInput" class="nav-search__input" placeholder="Search laptops, audio..." aria-label="Search products" />
+          <button type="submit" class="nav-search__btn" aria-label="Submit search"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </form>
+        <a href="wishlist.html" class="icon-btn" aria-label="Wishlist"><i class="fa-regular fa-heart"></i><span class="icon-btn__badge is-empty" id="wishlistCount">0</span></a>
+        <a href="cart.html" class="icon-btn" aria-label="Shopping Cart"><i class="fa-solid fa-bag-shopping"></i><span class="icon-btn__badge is-empty" id="cartCount">0</span></a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+  <aside class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+    <div class="mobile-nav__header">
+      <a href="index.html" class="brand-logo"><span class="brand-logo__icon"><i class="fa-solid fa-bolt"></i></span><span>Tech<em>Nova</em></span></a>
+      <button type="button" class="icon-btn" id="mobileNavClose" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="mobile-nav__links">
+      <a href="index.html" class="mobile-nav__link">Home <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="shop.html" class="mobile-nav__link">Shop <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="categories.html" class="mobile-nav__link">Categories <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="wishlist.html" class="mobile-nav__link">Wishlist <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="cart.html" class="mobile-nav__link">Shopping Cart <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="about.html" class="mobile-nav__link is-active">About Us <i class="fa-solid fa-chevron-right"></i></a>
+      <a href="contact.html" class="mobile-nav__link">Contact Us <i class="fa-solid fa-chevron-right"></i></a>
+    </div>
+  </aside>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fa-solid fa-chevron-right" style="font-size:0.7rem;"></i>
+          <span>About Us</span>
+        </nav>
+        <h1 class="page-hero__title">About TechNova</h1>
+        <p class="page-hero__desc">Serving technology enthusiasts, students, and professionals in Peshawar, Pakistan.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container about-split">
+        <div class="reveal">
+          <span class="section-header__tag">Our Story</span>
+          <h2 class="section-header__title">Modern Tech Shopping for Peshawar</h2>
+          <p style="margin-bottom:16px; font-size:1.05rem;">
+            TechNova is a technology-focused shopping destination serving customers in Peshawar, Pakistan. Our goal is to make modern technology and digital accessories accessible through a convenient and customer-friendly shopping experience.
+          </p>
+          <p class="text-muted" style="margin-bottom:24px;">
+            Whether you are a university student on University Road, a software developer in Hayatabad, or a gamer looking for responsive peripherals, TechNova is designed to help you compare specs clearly and browse curated electronics in a clean, distraction-free interface.
+          </p>
+          <a href="shop.html" class="btn btn--primary">Explore Catalog <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="about-media reveal reveal-delay-2">
+          <img src="assets/images/banners/about-store.jpg" alt="Modern technology desk and laptop setup" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container about-split">
+        <div class="about-media reveal">
+          <img src="assets/images/banners/about-team.jpg" alt="Person working with a MacBook in a bright workspace" loading="lazy" />
+        </div>
+        <div class="reveal reveal-delay-2">
+          <span class="section-header__tag">Mission &amp; Vision</span>
+          <h2 class="section-header__title">Built Around Clarity &amp; Trust</h2>
+          <div style="margin-bottom:20px;">
+            <h3 style="font-size:1.1rem; margin-bottom:6px; color:var(--brand-orange);">Our Mission</h3>
+            <p class="text-muted">To simplify how customers in Peshawar discover laptops, smartphones, audio gear, and everyday workspace accessories with transparent product specifications and an intuitive online experience.</p>
+          </div>
+          <div>
+            <h3 style="font-size:1.1rem; margin-bottom:6px; color:var(--brand-blue);">Our Vision</h3>
+            <p class="text-muted">To set a modern benchmark for regional electronics storefronts—combining international design standards with local accessibility across Khyber Pakhtunkhwa.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-header__tag">Why Choose TechNova</span>
+            <h2 class="section-header__title">Designed For Everyday Tech Buyers</h2>
+          </div>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-card__icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3 class="feature-card__title">Developer &amp; Student Ready</h3>
+            <p class="feature-card__desc">Curated ultrabooks, mechanical keyboards, and productivity mice tailored for study and coding.</p>
+          </article>
+          <article class="feature-card reveal reveal-delay-1">
+            <div class="feature-card__icon feature-card__icon--blue"><i class="fa-solid fa-list-check"></i></div>
+            <h3 class="feature-card__title">Clear Specifications</h3>
+            <p class="feature-card__desc">Structured spec tables so you can compare processors, memory, and connectivity at a glance.</p>
+          </article>
+          <article class="feature-card reveal reveal-delay-2">
+            <div class="feature-card__icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+            <h3 class="feature-card__title">Mobile-First Experience</h3>
+            <p class="feature-card__desc">Fast, responsive browsing across phones, tablets, and desktops with zero clutter.</p>
+          </article>
+          <article class="feature-card reveal reveal-delay-3">
+            <div class="feature-card__icon feature-card__icon--blue"><i class="fa-brands fa-whatsapp"></i></div>
+            <h3 class="feature-card__title">Direct Inquiry Option</h3>
+            <p class="feature-card__desc">Quickly reach out via our contact form or WhatsApp inquiry button on any product page.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo"><span class="brand-logo__icon"><i class="fa-solid fa-bolt"></i></span><span>Tech<em>Nova</em></span></a>
+          <p class="footer-brand__desc">A modern technology e-commerce storefront serving Peshawar, Khyber Pakhtunkhwa, Pakistan. Frontend demonstration with sample PKR pricing.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="X Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-col__title">Quick Links</h3>
+          <ul class="footer-col__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop All</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col__title">Categories</h3>
+          <ul class="footer-col__list">
+            <li><a href="shop.html?category=laptops">Laptops &amp; Computers</a></li>
+            <li><a href="shop.html?category=smartphones">Smartphones</a></li>
+            <li><a href="shop.html?category=gaming">Gaming Accessories</a></li>
+            <li><a href="shop.html?category=audio">Headphones &amp; Audio</a></li>
+            <li><a href="shop.html?category=smartwatches">Smart Watches</a></li>
+            <li><a href="shop.html?category=networking">Networking Devices</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col__title">Contact (Placeholder)</h3>
+          <div class="footer-contact-item"><i class="fa-solid fa-location-dot"></i><span>University Road, Peshawar, Khyber Pakhtunkhwa, Pakistan</span></div>
+          <div class="footer-contact-item"><i class="fa-solid fa-phone"></i><span>+92 300 0000000 (Placeholder)</span></div>
+          <div class="footer-contact-item"><i class="fa-solid fa-envelope"></i><span>hello@technova-demo.pk</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="footerYear">2026</span> TechNova Peshawar. Frontend E-Commerce Demo.</p>
+        <p>Demo Notice: Prices, stock, and reviews are sample demonstration data.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
